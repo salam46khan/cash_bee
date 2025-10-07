@@ -1,0 +1,23 @@
+.main-heading{
+    font-family: 'Nevanta', sans-serif;
+    background: linear-gradient(
+        to right,
+        #dbdbdb,
+        #686868,
+        #d3d2d2
+    );
+    font-weight: 900;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200%;
+    -webkit-text-fill-color: transparent;
+    animation: moveGradient 3s infinite alternate ease-in-out;
+}
+@keyframes moveGradient {
+    0% {
+        background-position: 0%;
+    }
+    100% {
+        background-position: 100%;
+    }
+}

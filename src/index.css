@@ -1,6 +1,13 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+@font-face {
+  font-family: 'Nevanta';
+  src: url('@/assets/font/Nevanta-Black.otf') format('truetype');
+}
+
+
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
