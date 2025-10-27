@@ -24,13 +24,13 @@ const Footer = () => {
                                 <h2 className="text-2xl font-medium ">Request a Demo</h2>
 
                                 <p className="mt-4 max-w-lg dark:text-gray-400">
-                                Welcome to KashBee — your smart, secure, and lightning-fast digital wallet for everyday payments.
-                                With KashBee, managing your money is easier than ever. You can send, receive, and store funds instantly, anytime, anywhere — all from the palm of your hand.
+                                Welcome to KashBee your smart, secure, and lightning-fast digital wallet for everyday payments. <br />
+                                With KashBee, managing your money is easier than ever. You can send, receive, and store funds instantly, anytime, anywhere all from the palm of your hand.
                                 </p>
                             </div>
 
                             <div>
-                                <h2 className="text-2xl font-medium">Request a Demo</h2>
+                                <h2 className="text-2xl font-medium">Follow Us</h2>
 
                                 <div className='flex items-center gap-3 mt-4'>
                                     <Link to={'/'}>

@@ -29,7 +29,7 @@ const Hero115 = ({
     flyingImg,
 }: Hero115Props) => {
     return (
-        <section className="overflow-hidden py-20">
+        <section className="overflow-hidden py-36">
             <div className="container mx-auto">
                 <div className="flex flex-col gap-5">
                     <div className="relative flex flex-col gap-5">
